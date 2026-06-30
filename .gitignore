@@ -1,0 +1,7 @@
+node_modules/
+.idea/
+.junie/
+database_backup.sql
+.system_generated/
+*.docx
+~$*.docx
